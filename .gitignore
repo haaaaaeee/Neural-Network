@@ -6,4 +6,5 @@ __MACOSX/
 .LSOverride
 Icon[]
 
+.ipynb_checkpoints
 #.gitignore
